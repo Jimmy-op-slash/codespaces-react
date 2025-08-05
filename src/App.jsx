@@ -11,7 +11,7 @@ function App() {
         <p className="small">
           Edit <code>src/App.jsx</code> and save to reload.
         </p>
-        <p>
+        <p>import
           <a
             className="App-link"
             href="https://reactjs.org"
